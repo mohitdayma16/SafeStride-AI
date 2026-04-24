@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="/GeminiApiService (snapshot).kt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/GeminiApiService (snapshot).kt" />
+              <option name="originalContent" value="package com.example.safestride_ai.data.remote&#10;&#10;import com.example.safestride_ai.model.GeminiGenerateContentRequest&#10;import com.example.safestride_ai.model.GeminiGenerateContentResponse&#10;import retrofit2.http.Body&#10;import retrofit2.http.POST&#10;import retrofit2.http.Query&#10;&#10;interface GeminiApiService {&#10;&#10;    @POST(&quot;v1/models/gemini-pro:generateContent&quot;)&#10;    suspend fun generateContent(&#10;        @Query(&quot;key&quot;) apiKey: String,&#10;        @Body request: GeminiGenerateContentRequest&#10;    ): GeminiGenerateContentResponse&#10;}&#10;&#10;" />
+              <option name="updatedContent" value="package com.example.safestride_ai.data.remote&#10;&#10;import com.example.safestride_ai.model.GeminiGenerateContentRequest&#10;import com.example.safestride_ai.model.GeminiGenerateContentResponse&#10;import retrofit2.http.Body&#10;import retrofit2.http.POST&#10;import retrofit2.http.Query&#10;&#10;interface GeminiApiService {&#10;&#10;    @POST(&quot;v1beta/models/gemini-pro:generateContent&quot;)&#10;    suspend fun generateContent(&#10;        @Query(&quot;key&quot;) apiKey: String,&#10;        @Body request: GeminiGenerateContentRequest&#10;    ): GeminiGenerateContentResponse&#10;}&#10;&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

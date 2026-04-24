@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">SafeWalk</string>
+    <string name="demo_mode_ready">Demo mode ready</string>
+    <string name="dashboard_title">Walking safely starts here</string>
+    <string name="dashboard_subtitle">Track location, monitor motion, and launch alerts without leaving this screen.</string>
+    <string name="login_title">Secure Access</string>
+    <string name="login_hint">Use Firebase Authentication to protect emergency contacts and alerts.</string>
+    <string name="emergency_title">Emergency SOS</string>
+    <string name="emergency_contact">Emergency Contact No.</string>
+    <string name="ai_title">AI Safety Assistant</string>
+    <string name="web_title">Web Safety Guide</string>
+</resources>

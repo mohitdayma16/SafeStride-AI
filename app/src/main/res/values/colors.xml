@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="safewalk_primary">#1E5A78</color>
+    <color name="safewalk_accent">#2A9D8F</color>
+    <color name="safewalk_background">#F5FAFD</color>
+    <color name="safewalk_text_primary">#143042</color>
+    <color name="safewalk_text_secondary">#5C6F7C</color>
+    <color name="safewalk_on_primary">#FFFFFF</color>
+    <color name="safewalk_error">#C62828</color>
+</resources>

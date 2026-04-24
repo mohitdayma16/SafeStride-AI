@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "403095345261",
+    "project_id": "safestride-ai",
+    "storage_bucket": "safestride-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403095345261:android:c023c38b2e0c0fe6934764",
+        "android_client_info": {
+          "package_name": "com.example.safestride_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCp8JX0-oF-wUkVKEDzjH8AAOdXuc32ZQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
